@@ -1,3 +1,0 @@
-module.exports=[84657,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(72639);a.n(d("[project]/iCloud Drive (Archive)/Documents/drainerS/Doc/trust-newUi/TRON/node_modules/next/dist/client/components/builtin/global-error.js <module evaluation>"))},95910,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(72639);a.n(d("[project]/iCloud Drive (Archive)/Documents/drainerS/Doc/trust-newUi/TRON/node_modules/next/dist/client/components/builtin/global-error.js"))},96518,a=>{"use strict";a.i(84657);var b=a.i(95910);a.n(b)}];
-
-//# sourceMappingURL=398a4_next_dist_client_components_builtin_global-error_136c31bc.js.map

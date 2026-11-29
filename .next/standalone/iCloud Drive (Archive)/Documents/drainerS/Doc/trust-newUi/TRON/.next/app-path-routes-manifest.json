@@ -1,7 +1,0 @@
-{
-  "/_global-error/page": "/_global-error",
-  "/_not-found/page": "/_not-found",
-  "/api/notify/route": "/api/notify",
-  "/api/wallet/scan/route": "/api/wallet/scan",
-  "/page": "/"
-}
